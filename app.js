@@ -10,7 +10,7 @@ require('dotenv').config();
 
 const allowedOrigins = [
   "http://localhost:3000", // local frontend
-  "https://doctor-appointment-system-frontend-tau.vercel.app" 
+  "https://lms-frontend-nine-cyan.vercel.app" 
 ];
 app.use(cors({
   origin: function(origin, callback){
